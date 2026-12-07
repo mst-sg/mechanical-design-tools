@@ -12,6 +12,20 @@ Free tools for mechanical engineers, used directly on [mst-us.ai](https://mst-us
 
 No account, API key or installation is needed for the hosted tools. Source code is open under the MIT license.
 
+## 3D CAD, BIM & Visual Drawing Cloud Tools (`app.mst-us.ai`)
+
+Need editable 3D B-Rep STEP/IFC output or visual revision comparison beyond flat CSV/BOM tables? Try **MST AI Engineer Cloud** — free online 3D preview and built-in sample testing, with single-file commercial export starting at **$2.99**:
+
+| Cloud Tool | What it finishes | Online |
+| --- | --- | --- |
+| 2D CAD to 3D STEP | Convert orthographic 2D DXF/DWG views into editable B-Rep `.step` solids with OpenCASCADE HLR projection scoring | [Open 2D → 3D STEP](https://app.mst-us.ai/2d-to-3d) |
+| Library-Driven 3D Assembly | Assemble 3D STEP fittings from built-in standard catalogs or your own uploaded `.step`/`.stp` part library | [Open Library Assembly](https://app.mst-us.ai/2d-to-3d/library-driven-assembly) |
+| Equipment to Revit / IFC Clearance | Generate BIM/IFC/Revit clearance envelopes and MEP zones from multi-view vendor equipment drawings | [Open Equipment to Revit](https://app.mst-us.ai/2d-to-3d/revit-equipment-clearance-zone) |
+| Visual 2D Drawing Diff | Overlay PDF/DXF/DWG drawing revisions and detect fake dimensions or silent geometry shifts | [Open Drawing Diff](https://app.mst-us.ai/drawing-diff) |
+| Drawing Stamp & Watermark Cleanup | Remove red approval stamps and CAD watermarks from scanned engineering drawings | [Open Drawing Clean](https://app.mst-us.ai/drawing-clean) |
+
+*(Public cloud workbench is built for non-confidential evaluation and self-serve conversions; confidential production drawings and private PDM libraries are supported via MST's on-premise NeuroBox D deployment.)*
+
 ## Complete a drawing-to-BOM task
 
 [Run the complete bracket exercise](https://mst-us.ai/tools/handbook/?utm_source=github&utm_medium=repository&utm_campaign=us_drawing_bom_lab#drawing-bom) · [Download the input/output pack](https://mst-us.ai/tools/labs/drawing-bom/drawing-bom-lab.zip?utm_source=github&utm_medium=repository&utm_campaign=us_drawing_bom_lab) · [Read the handbook](https://mst-us.ai/tools/handbook/?utm_source=github&utm_medium=repository&utm_campaign=us_handbook)

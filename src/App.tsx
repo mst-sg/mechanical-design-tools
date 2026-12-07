@@ -306,18 +306,34 @@ function ToolDirectory() {
         ))}
       </div>
       <section className="guide">
-        <h2>More drawing tools</h2>
+        <h2>3D CAD, BIM &amp; visual drawing cloud tools</h2>
         <div className="related-links">
-          <a href="https://mst-us.ai/drawingdiff/diff" target="_top">
-            Drawing comparison ↗
+          <a href="https://app.mst-us.ai/2d-to-3d" target="_top">
+            2D DXF/DWG to 3D STEP ↗
           </a>
-          <a href="https://mst-us.ai/drawingdiff/clean" target="_top">
-            Watermark remover ↗
+          <a
+            href="https://app.mst-us.ai/2d-to-3d/library-driven-assembly"
+            target="_top"
+          >
+            Library-driven 3D STEP assembly ↗
+          </a>
+          <a
+            href="https://app.mst-us.ai/2d-to-3d/revit-equipment-clearance-zone"
+            target="_top"
+          >
+            Equipment to Revit &amp; IFC clearance ↗
+          </a>
+          <a href="https://app.mst-us.ai/drawing-diff" target="_top">
+            Visual 2D drawing comparison ↗
+          </a>
+          <a href="https://app.mst-us.ai/drawing-clean" target="_top">
+            Stamp &amp; watermark remover ↗
           </a>
         </div>
         <p>
-          These existing DrawingDiff services have separate processing and usage
-          terms.
+          Hosted on MST AI Engineer Cloud (app.mst-us.ai) with free online
+          preview and single-file unlock from $2.99, under separate cloud
+          service terms.
         </p>
       </section>
       <section className="guide">
