@@ -165,7 +165,10 @@ With a repository administrator’s existing `gh` login, run `python3 scripts/gi
 
 See [server deployment and data contract](docs/server-processing.md). Use Node 24. Run `npm run build`, start `npm run start:jobs`, then `npm run preview`; the local preview proxies `/tools-api/` to loopback port 4174. The browser suite starts its own bounded local service. `npm run test:server` verifies PNG/PDF rendering, the Paddle HTTP contract and negative access/resource paths. Real GPU inference is a separate required release gate. No third-party inference service is used.
 
-## Related SEMI F78 IGS & P&ID-to-3D Resources
+## Related MST B-Rep AI, SEMI F78 IGS & P&ID-to-3D Resources
 
+- **MST-BRepA v5 Benchmarks & Offline STEP Audit Kit (MIT)**: 26M B-Rep model benchmarks (MFCAD++ 99.87% mIoU, 83.95% 3D Port Seg, 0.07 ms pure-CPU PDM 3D duplicate search, SOLIDWORKS 2024 SP5 verified `.bas` macros) + zero-upload local STEP folder duplicate pre-auditor -> https://github.com/mst-sg/mst-brepa-benchmark
+- **Live Dumb STEP -> SOLIDWORKS Feature Tree & PDM 3D Duplicate Audit**: https://app.mst-us.ai/step-to-feature-tree · https://app.mst-us.ai/pdm-duplicate-search
+- **MST CAD MCP Server (MIT, 13 Tools for Claude / Cursor / Windsurf / Antigravity)**: `npx -y github:mst-sg/mst-cad-mcp` -> https://github.com/mst-sg/mst-cad-mcp
 - **Open-Source MIT SEMI F78 IGS 1.125" & 1.500" 3D STEP Library**: 30 clean-room OpenCASCADE B-Rep substrate blocks & surface-mount valves/MFC/filters + 2 assembled Gas Box packs (`STEP` + BOM CSV + SOLIDWORKS VBA macro) -> https://github.com/mst-sg/semi-f78-igs-step-library
 - **Live P&ID -> 3D Semiconductor Gas-Box Studio (Free 3D Preview)**: 1-click switch between SEMI F78 IGS 1.125" / 1.500" and 1/4" VCR orbital-weld -> https://app.mst-us.ai/pid-to-3d
